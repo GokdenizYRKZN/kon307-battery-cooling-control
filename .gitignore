@@ -1,0 +1,22 @@
+# Course handouts (instructor's files, not ours to publish)
+Final_Project.pdf
+Sample-Project-2.pdf
+
+# Local agent tooling (MathWorks skills, installed per machine)
+.claude/
+.github/
+
+# Simulink / MATLAB generated files
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mexw64
+sccprj/
+codegen/
+
+# Python / OS
+__pycache__/
+docs/_block.png
+desktop.ini
+Thumbs.db
